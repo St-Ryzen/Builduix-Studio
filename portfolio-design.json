@@ -1,0 +1,416 @@
+{
+  "name": "Portfolio Site — Maloum-inspired Layout",
+  "version": "1.0.0",
+  "generatedAt": "2025-09-06T08:51:13.546152",
+  "reference": {
+    "site": "https://www.maloum.com/en",
+    "notes": [
+      "Structure mirrors hero > why section > features grid > creators/gallery > testimonials > FAQ > footer.",
+      "Top-right auth CTAs and language switcher; repeated CTAs across page.",
+      "Prominent stat sub-hero line ('empowering over 50,000 creators...' style).",
+      "Multiple image blocks flanking copy; grid/stack on mobile.",
+      "FAQ uses accordion; testimonials are stacked quotes.",
+      "Footer contains contact, company address, socials, sitemap & legal links."
+    ]
+  },
+  "branding": {
+    "colorPalette": {
+      "primary": "#111111",
+      "background": "#0A0A0A",
+      "surface": "#121212",
+      "accent": "#9D5CFF",
+      "accentAlt": "#FF3D71",
+      "muted": "#6B7280",
+      "text": "#FFFFFF",
+      "textSecondary": "#D1D5DB"
+    },
+    "typography": {
+      "display": {
+        "family": "Inter, Poppins, or Manrope",
+        "weight": [
+          700,
+          800
+        ]
+      },
+      "body": {
+        "family": "Inter, System-UI",
+        "weight": [
+          400,
+          500
+        ]
+      },
+      "scale": {
+        "h1": "clamp(2.4rem, 3.8vw, 4rem)",
+        "h2": "clamp(1.6rem, 2.4vw, 2.25rem)",
+        "h3": "1.25rem",
+        "body": "1rem"
+      }
+    },
+    "radius": {
+      "xl": "1.25rem",
+      "lg": "0.75rem",
+      "md": "0.5rem"
+    },
+    "shadow": {
+      "soft": "0 8px 30px rgba(0,0,0,0.25)"
+    }
+  },
+  "layout": {
+    "header": {
+      "sticky": true,
+      "maxWidth": "1200px",
+      "logoLeft": true,
+      "navLinks": [
+        "Home",
+        "Why Us",
+        "Features",
+        "Creators/Gallery",
+        "FAQ"
+      ],
+      "ctaButtons": [
+        {
+          "label": "Sign up for free",
+          "variant": "primary"
+        },
+        {
+          "label": "Login",
+          "variant": "ghost"
+        }
+      ],
+      "languageSwitcher": true
+    },
+    "sections": [
+      {
+        "id": "hero",
+        "type": "split-hero",
+        "properties": {
+          "headline": "The home for bold creators and their fans",
+          "subcopy": "Empowering over 50,000 creators to thrive",
+          "primaryCTA": {
+            "label": "Sign up for free",
+            "href": "#signup"
+          },
+          "secondaryCTA": {
+            "label": "Login",
+            "href": "#login"
+          },
+          "media": {
+            "kind": "image-collage",
+            "aspect": "16/10",
+            "parallax": true
+          }
+        },
+        "animations": {
+          "headline": "fade-in-up",
+          "media": "parallax-y",
+          "stat": "count-up"
+        }
+      },
+      {
+        "id": "why",
+        "type": "icon-cards",
+        "heading": "Why Choose Us?",
+        "cards": [
+          {
+            "title": "Get discovered",
+            "body": "Smart discovery connects you to fans who match your content.",
+            "icon": "sparkles"
+          },
+          {
+            "title": "All popular payments",
+            "body": "PayPal, credit cards, Klarna/SOFORT and more.",
+            "icon": "credit-card"
+          },
+          {
+            "title": "24/7 Assistant",
+            "body": "Direct, personal support whenever you need it.",
+            "icon": "headset"
+          }
+        ],
+        "grid": {
+          "cols": 3,
+          "gap": "2rem"
+        },
+        "animations": {
+          "card": "hover-lift"
+        }
+      },
+      {
+        "id": "features",
+        "type": "feature-grid",
+        "heading": "Unlock success with our key features",
+        "items": [
+          {
+            "title": "Discovery page",
+            "desc": "Connect directly with the right audience.",
+            "media": "image"
+          },
+          {
+            "title": "Monthly subscription",
+            "desc": "Build steady recurring income.",
+            "media": "image"
+          },
+          {
+            "title": "Innovative media library",
+            "desc": "Tag, filter and organize your assets easily.",
+            "media": "image"
+          },
+          {
+            "title": "Physical products",
+            "desc": "Sell merch and items to deepen fan connection.",
+            "media": "image"
+          },
+          {
+            "title": "Refer & earn",
+            "desc": "Earn a commission by inviting others.",
+            "media": "image"
+          },
+          {
+            "title": "Safe & anonymous",
+            "desc": "Privacy-first, EU-grade compliance.",
+            "media": "image"
+          }
+        ],
+        "grid": {
+          "cols": 3,
+          "gap": "2rem"
+        },
+        "animations": {
+          "reveal": "stagger-fade-up"
+        }
+      },
+      {
+        "id": "creators",
+        "type": "gallery",
+        "heading": "Featured creators",
+        "layout": "masonry",
+        "cta": {
+          "label": "Discover creators",
+          "href": "#"
+        },
+        "animations": {
+          "onScroll": "zoom-in-lazyload"
+        }
+      },
+      {
+        "id": "testimonials",
+        "type": "quotes",
+        "heading": "Success stories: what creators say",
+        "variant": "cards",
+        "items": [
+          {
+            "author": "Mary",
+            "handle": "@mary",
+            "quote": "Feels like a social platform—more personal and real.",
+            "avatar": "placeholder.jpg"
+          },
+          {
+            "author": "Vanessa",
+            "handle": "@vanessa_liberte",
+            "quote": "I finally feel valued as a creator here.",
+            "avatar": "placeholder.jpg"
+          },
+          {
+            "author": "Deanna",
+            "handle": "@cutedeanna",
+            "quote": "Gave me the features to build my community from zero.",
+            "avatar": "placeholder.jpg"
+          }
+        ],
+        "animations": {
+          "reveal": "fade-in",
+          "hover": "tilt"
+        }
+      },
+      {
+        "id": "faq",
+        "type": "accordion",
+        "heading": "FAQ",
+        "groups": [
+          {
+            "title": "For creators",
+            "items": [
+              {
+                "q": "What is this platform?",
+                "a": "Fast-growing creator platform with safety and quality focus."
+              },
+              {
+                "q": "How do I become a creator?",
+                "a": "Register in under 3 minutes, verify to upload."
+              },
+              {
+                "q": "How can I earn money?",
+                "a": "Subscriptions, tips, and product sales."
+              },
+              {
+                "q": "What content is allowed?",
+                "a": "Open-minded but consent and integrity are core."
+              }
+            ]
+          },
+          {
+            "title": "For fans",
+            "items": [
+              {
+                "q": "Is it free?",
+                "a": "Explore freely; subscribe for premium content."
+              },
+              {
+                "q": "How does it work?",
+                "a": "Discover content matching your preferences with social interactions."
+              },
+              {
+                "q": "Can I be anonymous?",
+                "a": "Privacy-first; no disclosure of personal or payment data."
+              },
+              {
+                "q": "What payment options are available?",
+                "a": "PayPal, Credit card, Klarna/SOFORT, Crypto."
+              }
+            ]
+          }
+        ],
+        "animations": {
+          "accordion": "smooth-height"
+        }
+      },
+      {
+        "id": "cta-footer",
+        "type": "cta-banner",
+        "heading": "Join the fastest growing platform",
+        "primaryCTA": {
+          "label": "Sign up for free",
+          "href": "#signup"
+        },
+        "background": "gradient-accent",
+        "animations": {
+          "reveal": "scale-in"
+        }
+      }
+    ]
+  },
+  "components": {
+    "buttons": {
+      "primary": {
+        "style": [
+          "rounded-2xl",
+          "shadow-soft"
+        ],
+        "hover": "translate-y-[-1px] scale(1.01)"
+      },
+      "ghost": {
+        "style": [
+          "opacity-80"
+        ],
+        "hover": "opacity-100 underline"
+      }
+    },
+    "cards": {
+      "elevation": "soft",
+      "hover": "lift",
+      "radius": "xl"
+    },
+    "accordion": {
+      "transitionMs": 260,
+      "easing": "cubic-bezier(0.2,0.8,0.2,1)"
+    },
+    "navbar": {
+      "blur": true,
+      "backdrop": "rgba(0,0,0,0.4)",
+      "onScrollShrink": true
+    }
+  },
+  "motion": {
+    "library": "framer-motion (or CSS transitions)",
+    "presets": {
+      "fade-in-up": {
+        "y": 16,
+        "opacity": 0,
+        "duration": 0.6,
+        "stagger": 0.08
+      },
+      "stagger-fade-up": {
+        "y": 18,
+        "opacity": 0,
+        "duration": 0.55,
+        "stagger": 0.06
+      },
+      "parallax-y": {
+        "speed": 0.2
+      },
+      "hover-lift": {
+        "translateY": -6,
+        "shadow": "soft"
+      },
+      "scale-in": {
+        "scale": [
+          0.98,
+          1
+        ],
+        "opacity": [
+          0,
+          1
+        ],
+        "duration": 0.4
+      }
+    }
+  },
+  "responsive": {
+    "breakpoints": {
+      "sm": 640,
+      "md": 768,
+      "lg": 1024,
+      "xl": 1280
+    },
+    "rules": [
+      "Hero splits into stacked column on < md.",
+      "Grids collapse 3 → 2 → 1 across md/lg/sm.",
+      "Reduce paddings and headline sizes on small screens.",
+      "Navbar becomes hamburger with slide-in drawer."
+    ]
+  },
+  "accessibility": {
+    "contrast": "AA minimum",
+    "focus": "Visible outline on interactive elements",
+    "prefersReducedMotion": "Disable parallax & heavy animations"
+  },
+  "contentPlaceholders": {
+    "logo": "Your logo here",
+    "images": [
+      "hero-1.jpg",
+      "feature-1.jpg",
+      "gallery-1.jpg"
+    ],
+    "legal": {
+      "company": "Your Company Name",
+      "address": "Your Address",
+      "email": "hello@example.com"
+    },
+    "socials": [
+      "Instagram",
+      "X/Twitter"
+    ]
+  },
+  "techStack": {
+    "framework": "Next.js (App Router)",
+    "styling": "Tailwind CSS + shadcn/ui",
+    "icons": "lucide-react",
+    "motion": "framer-motion",
+    "forms": "react-hook-form + zod (optional)",
+    "deployment": "Vercel"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "sections": [
+        "hero",
+        "why",
+        "features",
+        "creators",
+        "testimonials",
+        "faq",
+        "cta-footer"
+      ]
+    }
+  ]
+}
